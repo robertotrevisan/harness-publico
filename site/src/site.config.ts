@@ -15,6 +15,7 @@ export const site = {
     // Instala todas as skills do repo (aninhadas em plugins/*/skills/*) — precisa de --full-depth.
     installAll: `npx skills add ${repoSlug} --full-depth`,
   },
+  // Mantenedor do repositório. A autoria de cada skill fica em plugins/*/docs/<skill>.md.
   author: {
     name: 'Roberto Trevisan',
     email: 'trevisan@gmail.com',

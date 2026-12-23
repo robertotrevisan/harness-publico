@@ -1,9 +1,9 @@
 {
   "name": "spec-driven-development",
-  "version": "1.0.0",
-  "description": "Fluxo spec-driven para software: escrever PRD, TRD e converter conversas em spec",
+  "version": "1.0.1",
+  "description": "Fluxo spec-driven para software: escrever PRD, TRD e converter conversas em spec (to-spec, de Matt Pocock, licença MIT)",
   "author": {
-    "name": "Roberto Trevisan",
-    "email": "trevisan@gmail.com"
+    "name": "Fabricio Veronez",
+    "url": "https://github.com/fabricioveronez"
   }
 }

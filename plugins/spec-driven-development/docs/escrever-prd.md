@@ -34,3 +34,7 @@ Nenhum. A skill lê `references/template-prd.md` (incluído) como estrutura can�
 - Não gera SPEC, PLAN ou TASKS de implementação — isso é papel de outra etapa do fluxo
 - Não toma decisões de negócio — lacunas bloqueantes voltam como pergunta fechada ao usuário
 - Uma decisão arquitetural durável (banco, auth, padrão estrutural) encontrada no input não vira decisão de produto — a skill sinaliza que é candidata a ADR
+
+## Autoria
+
+Skill de Fabricio Veronez, copiada sem alterações de [fabricioveronez/harness-publico](https://github.com/fabricioveronez/harness-publico).
