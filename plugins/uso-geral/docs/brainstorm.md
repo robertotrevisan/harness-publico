@@ -49,3 +49,7 @@ Continua o brainstorm de ontem — docs/brainstorm-sistema-agendamento.md
 - Só sai do modo com frases explícitas como "pode criar", "implementa", "vai em frente"
 - A lente de especificação não produz estimativa, cronograma, código, endpoints nem modelagem de tabela
 - O documento gerado é base para escrever a spec, não a spec final
+
+## Autoria
+
+Skill de Fabricio Veronez, copiada sem alterações de [fabricioveronez/harness-publico](https://github.com/fabricioveronez/harness-publico).

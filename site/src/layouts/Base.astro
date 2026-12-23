@@ -51,7 +51,10 @@ const fullTitle = title ? `${title} · ${site.name}` : `${site.name} — ${site.
 
     <footer class="mt-16 border-t border-zinc-200 py-8 text-sm text-zinc-500 dark:border-zinc-800 dark:text-zinc-400">
       <div class="mx-auto max-w-6xl px-4">
-        <p>{site.name} · por {site.author.name}</p>
+        <p>{site.name} · mantido por {site.author.name}</p>
+        <p class="mt-1">
+          Skills de <a class="underline" href="https://github.com/fabricioveronez/harness-publico">Fabricio Veronez</a> e <a class="underline" href="https://github.com/mattpocock/skills">Matt Pocock</a>. Site adaptado do harness-publico de Fabricio Veronez.
+        </p>
         <p class="mt-1">
           Instalar todas as skills: <code class="rounded bg-zinc-100 px-1.5 py-0.5 font-mono text-xs dark:bg-zinc-800">{site.repo.installAll}</code>
         </p>

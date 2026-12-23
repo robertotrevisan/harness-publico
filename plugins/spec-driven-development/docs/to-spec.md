@@ -31,3 +31,7 @@ Requer que o issue tracker do projeto e o vocabulário de labels de triagem já 
 
 - Não entrevista o usuário — se a conversa não tiver contexto suficiente, a spec sai incompleta em vez de gerar perguntas
 - Depende de um issue tracker e vocabulário de labels já configurados na sessão
+
+## Autoria e licença
+
+Skill de Matt Pocock, copiada sem alterações de [mattpocock/skills](https://github.com/mattpocock/skills). Copyright (c) 2026 Matt Pocock, licença MIT. O texto completo está no arquivo `LICENSE`, na pasta da skill.

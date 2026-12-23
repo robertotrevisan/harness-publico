@@ -15,9 +15,9 @@ references:
 
 ## 1. Contexto
 
-- **Produto/área**: `harness-publico` — repositório e site públicos que distribuem skills próprias do Claude Code como um marketplace instalável.
-- **Estado atual**: antes desta feature, as skills do mantenedor (`brainstorm`, `escrever-prd`, `escrever-trd`, `to-spec`) existiam apenas localmente, sem forma de compartilhar com outras pessoas nem de navegar/descobrir o que estava disponível.
-- **Problema**: skills úteis ficavam presas ao ambiente local do autor. Não havia como outra pessoa descobrir, entender o que cada skill faz, ou instalá-la sem copiar arquivos manualmente.
+- **Produto/área**: `harness-publico` — repositório e site públicos que distribuem skills do Claude Code usadas pelo mantenedor, de autoria de terceiros, como um marketplace instalável.
+- **Estado atual**: antes desta feature, as skills usadas pelo mantenedor (`brainstorm`, `escrever-prd`, `escrever-trd`, `to-spec`) existiam apenas localmente, sem forma de compartilhar com outras pessoas nem de navegar/descobrir o que estava disponível.
+- **Problema**: skills úteis ficavam presas ao ambiente local do mantenedor. Não havia como outra pessoa descobrir, entender o que cada skill faz, ou instalá-la sem copiar arquivos manualmente.
 
 > **Contexto técnico** (Astro, Tailwind, Pagefind, GitHub Actions/Pages) vive no TRD (`docs/trd.md`).
 
@@ -41,7 +41,7 @@ references:
 
 - Autenticação, contas de usuário ou controle de acesso — o marketplace é público e somente leitura *(premissa — confirme ou corrija)*
 - Avaliações, comentários ou métricas de uso por skill — não há mecanismo de feedback do visitante nesta versão *(premissa — confirme ou corrija)*
-- Publicação automatizada de skills de terceiros — o marketplace distribui apenas skills de autoria do mantenedor deste repositório
+- Publicação automatizada de skills de terceiros — cada skill entra manualmente, com autor, origem e licença registrados no README
 - Versionamento semântico rigoroso de skills individuais — apenas plugins têm campo `version`, skills não
 
 ## 3. Funcionalidades
@@ -137,7 +137,7 @@ Não incluído — a ramificação de regra desta feature (skill com/sem doc, bu
 
 ### Milestone 1: Lançar o marketplace público navegável
 
-**Por que é um marco:** primeira vez que uma skill do mantenedor fica disponível para qualquer pessoa descobrir e instalar sem contato direto — sai do "só existe no meu ambiente" para "existe publicamente".
+**Por que é um marco:** primeira vez que uma skill usada pelo mantenedor fica disponível para qualquer pessoa descobrir e instalar sem contato direto — sai do "só existe no meu ambiente" para "existe publicamente".
 
 **Funcionalidades:** US01, US02, US03, US04
 
@@ -181,5 +181,6 @@ Não incluído — a ramificação de regra desta feature (skill com/sem doc, bu
 
 ## 9. Registro de Decisões
 
+- **2026-12-23:** Corrigida a autoria das skills: `brainstorm`, `escrever-prd` e `escrever-trd` são de Fabricio Veronez e `to-spec` é de Matt Pocock (MIT). Motivo: a versão anterior deste documento as descrevia como de autoria do mantenedor.
 - **2026-09-21:** Agrupar as 4 skills em 2 plugins temáticos (`spec-driven-development`, `uso-geral`) em vez de um único plugin ou skills soltas. Motivo: replica o padrão do marketplace de referência (`fabricioveronez/harness-publico`) e facilita a navegação por domínio à medida que o catálogo crescer.
 - **2026-09-21:** PRD criado retroativamente — a feature já foi implementada e publicada na mesma sessão em que este documento foi escrito. Motivo: registrar a intenção de produto para orientar atualizações futuras, mesmo sem ter passado pelo fluxo draft-first→implementação nesta primeira rodada.

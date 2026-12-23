@@ -28,3 +28,7 @@ Nenhum. A skill usa `references/template-trd.md` e `references/template-adr.md` 
 - Não cria PRDs — isso é papel da `escrever-prd`
 - ADR `aceito` é imutável, exceto o campo `status` quando outro ADR o supersede — revisar uma decisão é criar um ADR novo, nunca editar o antigo
 - Não toma decisões de negócio — lacunas voltam ao usuário
+
+## Autoria
+
+Skill de Fabricio Veronez, copiada sem alterações de [fabricioveronez/harness-publico](https://github.com/fabricioveronez/harness-publico).
